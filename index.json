@@ -545,12 +545,13 @@
       "height": null
     },
     {
-      "path": "event_candle_2023/scenario_se/se_event_candle_2023_004; se_event_candle_2023_007.wav",
+      "path": "event_candle_2023/scenario_se/se_event_candle_2023_004.wav",
       "bundleName": "event_story/event_candle_2023/scenario_se",
       "sha256": "cf4a9772ea3b9b312b2f5e6408de37fd9675c9b806afe35c56d9c1d814ee049c",
       "size": 173504,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "se_event_candle_2023_004; se_event_candle_2023_007"
     },
     {
       "path": "event_candle_2023/scenario_se/se_event_candle_2023_005.wav",
